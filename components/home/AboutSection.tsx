@@ -106,11 +106,11 @@ const About = () => {
                                             <motion.h3 variants={introPictureVariants} // Use the header animation variants
                                                 initial="hide"
                                                 whileInView="show"
-                                                transition={{ duration: 1.01 }} className="text-head py-2">treÿsta: Where Trust Meets Fun in Real Estate</motion.h3>
+                                                transition={{ duration: 1.01 }} className="text-head py-2">Treÿsta: Where Trust Meets Fun in Real Estate</motion.h3>
                                             <motion.p variants={introPictureVariants} // Use the header animation variants
                                                 initial="hide"
                                                 whileInView="show"
-                                                transition={{ duration: 1.02 }} className="text-para">At treysta, trust isn’t just a value; it’s our IDENTITY.</motion.p>
+                                                transition={{ duration: 1.02 }} className="text-para">At Treÿsta, trust isn’t just a value; it’s our IDENTITY.</motion.p>
 
                                             <motion.p variants={introPictureVariants} // Use the header animation variants
                                                 initial="hide"
