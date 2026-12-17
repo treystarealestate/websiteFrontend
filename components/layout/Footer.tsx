@@ -67,7 +67,7 @@ const Footer = () => {
                                     <div>
                                         <h6 className='text-gold'>Get In Touch</h6>
                                         <div className="mainHead text-start pb-0 pb-lg-3 pb-md-3">
-                                            <p className="text-para mb-0">The Treysta Real Estate Brokerage L.L.C.</p>
+                                            <p className="text-para mb-0">The Treÿsta Real Estate Brokerage L.L.C.</p>
                                             <p className="text-para">Dubai UAE</p>
                                         </div>
                                         <div>
@@ -109,7 +109,7 @@ const Footer = () => {
                                                     <Link href="/terms-of-use" className='text-white'>Terms of use</Link>
                                                 </li> */}
                                                 <li className="d-inline">
-                                                    <Link href="/privacy-policy" className='text-white'>Privacy policy</Link>
+                                                    <Link href="/privacy-policy" className='text-white'>Privacy Policy</Link>
                                                 </li>
                                                 {/* <li className="d-inline">
                                                     <a href="http://" className='text-white'>Sitemap</a>
@@ -121,7 +121,7 @@ const Footer = () => {
                                 <div className="col-12 col-lg-6 col-md-6 my-auto">
                                     <div className="text-center text-lg-end text-md-end pt-4">
                                         <div className="footCopy">
-                                            <p className='mb-0 text-white'>© {new Date().getFullYear()} - The treysta Realestate Brokerage</p>
+                                            <p className='mb-0 text-white'>© {new Date().getFullYear()} - The treysta Real Estate Brokerage</p>
                                         </div>
                                     </div>
                                 </div>
